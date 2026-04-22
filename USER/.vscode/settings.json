@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "led.h": "c",
+        "sys.h": "c",
+        "stm32f10x.h": "c",
+        "freertos.h": "c",
+        "task.h": "c",
+        "usart_3.h": "c",
+        "usart.h": "c",
+        "bsp.h": "c",
+        "oled.h": "c",
+        "delay.h": "c",
+        "timer.h": "c",
+        "key.h": "c"
+    }
+}
